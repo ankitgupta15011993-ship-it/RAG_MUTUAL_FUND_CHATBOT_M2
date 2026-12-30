@@ -1,0 +1,20 @@
+# Temporary Phase 0 check: can GitHub Actions fetch a Groww page?
+name: Groww reachability check
+on: workflow_dispatch
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Fetch one Groww page
+        run: |
+          status=$(curl -sL -m 30 -o page.html -w '%{http_code}' \
+            -A 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/130 Safari/537.36' \
+            https://groww.in/mutual-funds/hdfc-mid-cap-fund-direct-growth || true)
+          echo "HTTP status: $status"
+          test "$status" = "200"
+          grep -q 'mfServerSideData' page.html
+          echo "Groww data found"

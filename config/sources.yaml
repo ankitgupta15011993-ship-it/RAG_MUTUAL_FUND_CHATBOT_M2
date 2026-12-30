@@ -1,0 +1,34 @@
+# The exact Groww URLs in schemes.yaml are also allowed.
+allowed_domains:
+  - hdfcfund.com
+  - amfiindia.com
+  - sebi.gov.in
+
+factsheets:
+  main:
+    name: HDFC MF Factsheet
+    source_name: HDFC Mutual Fund
+    url: https://www.hdfcfund.com/mutual-funds/factsheets
+    verified_on: 2026-12-31
+  index_solutions:
+    name: HDFC MF Index Solutions Factsheet
+    source_name: HDFC Mutual Fund
+    url: https://www.hdfcfund.com/mutual-funds/factsheets
+    verified_on: 2026-12-31
+
+links:
+  education_default:
+    name: Understanding Mutual Funds
+    source_name: SEBI
+    url: https://investor.sebi.gov.in/understanding_mf.html
+    verified_on: 2026-12-31
+  education_costs:
+    name: AMFI Investor Corner
+    source_name: AMFI
+    url: https://www.amfiindia.com/investor
+    verified_on: 2026-12-31
+  amc_home:
+    name: HDFC Mutual Fund
+    source_name: HDFC Mutual Fund
+    url: https://www.hdfcfund.com
+    verified_on: 2026-12-31
