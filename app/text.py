@@ -47,3 +47,12 @@ def split_sentences(text: str) -> list[str]:
 
 def count_sentences(text: str) -> int:
     return len(split_sentences(text))
+
+
+_URL_RE = re.compile(
+    r"(https?://|www\.|\b[a-z0-9-]+\.(com|in|org|net|gov|io|co)\b)", re.IGNORECASE
+)
+
+
+def contains_url(text: str) -> bool:
+    return bool(_URL_RE.search(text))

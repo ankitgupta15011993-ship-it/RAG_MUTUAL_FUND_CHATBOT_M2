@@ -25,7 +25,7 @@ class Settings(BaseSettings):
     llm_temperature: float = Field(0.5, ge=0, le=2)
     llm_classifier_enabled: bool = False
 
-    llm_rpm: int = Field(8, gt=0)
+    llm_rpm: int = Field(10, gt=0)
     llm_rpd: int = Field(100, gt=0)
     llm_tpm: int = Field(8000, gt=0)
     llm_tpd: int = Field(200000, gt=0)

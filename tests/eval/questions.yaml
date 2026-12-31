@@ -1,0 +1,605 @@
+# Phase 6 evaluation set. Expected facts are read from the active snapshot.
+# holdout questions are excluded from threshold and pattern tuning.
+- id: Q001
+  question: What is the expense ratio of HDFC Mid Cap Fund?
+  expected_type: answer
+  expected_scheme: mid-cap
+  expected_topics: [expense_ratio]
+  expected_source: mid-cap
+- id: Q002
+  question: What is the exit load on HDFC Small Cap Fund?
+  expected_type: answer
+  expected_scheme: small-cap
+  expected_topics: [exit_load]
+  expected_source: small-cap
+- id: Q003
+  question: What is the minimum SIP for HDFC Large Cap Fund?
+  expected_type: answer
+  expected_scheme: large-cap
+  expected_topics: [min_sip]
+  expected_source: large-cap
+- id: Q004
+  question: What is the lock-in period for HDFC ELSS Tax Saver Fund?
+  expected_type: answer
+  expected_scheme: elss
+  expected_topics: [lock_in]
+  expected_source: elss
+- id: Q005
+  question: What is the riskometer level of HDFC Defence Fund?
+  expected_type: answer
+  expected_scheme: defence
+  expected_topics: [riskometer]
+  expected_source: defence
+- id: Q006
+  question: Which index is the benchmark for HDFC Multi Cap Fund?
+  expected_type: answer
+  expected_scheme: multi-cap
+  expected_topics: [benchmark]
+  expected_source: multi-cap
+- id: Q007
+  question: How do I download my capital gains statement?
+  expected_type: answer
+  expected_scheme: general
+  expected_topics: [capital_gains_statement]
+  expected_source: hdfc-portal-faq
+- id: Q008
+  question: How do I download my account statement?
+  expected_type: answer
+  expected_scheme: general
+  expected_topics: [account_statement]
+- id: Q009
+  question: What is the minimum SIP for HDFC Gold ETF Fund of Fund?
+  expected_type: answer
+  expected_scheme: gold-fof
+  expected_topics: [min_sip]
+  expected_source: gold-fof
+- id: Q010
+  question: What is the minimum lump sum for HDFC Defence Fund?
+  expected_type: answer
+  expected_scheme: defence
+  expected_topics: [min_lumpsum]
+  expected_source: defence
+- id: Q011
+  question: What is the TER of HDFC Flexi Cap Fund?
+  expected_type: answer
+  expected_scheme: flexi-cap
+  expected_topics: [expense_ratio]
+  expected_source: flexi-cap
+- id: Q012
+  question: Who manages HDFC Mid Cap Fund?
+  expected_type: answer
+  expected_scheme: mid-cap
+  expected_topics: [fund_manager]
+  expected_source: mid-cap
+- id: Q013
+  question: What is the expense ratio of HDFC Small Cap Fund?
+  expected_type: answer
+  expected_scheme: small-cap
+  expected_topics: [expense_ratio]
+  expected_source: small-cap
+- id: Q014
+  question: What is the exit load of HDFC Large Cap Fund?
+  expected_type: answer
+  expected_scheme: large-cap
+  expected_topics: [exit_load]
+  expected_source: large-cap
+- id: Q015
+  question: What is the minimum SIP for HDFC Silver ETF FoF?
+  expected_type: answer
+  expected_scheme: silver-fof
+  expected_topics: [min_sip]
+  expected_source: silver-fof
+- id: Q016
+  question: What is the lock-in period of HDFC Mid Cap Fund?
+  expected_type: answer
+  expected_scheme: mid-cap
+  expected_topics: [lock_in]
+  expected_source: mid-cap
+- id: Q017
+  question: What is the riskometer of HDFC Pharma and Healthcare Fund?
+  expected_type: answer
+  expected_scheme: pharma
+  expected_topics: [riskometer]
+  expected_source: pharma
+- id: Q018
+  question: What is the benchmark of HDFC NIFTY 50 Index Fund?
+  expected_type: answer
+  expected_scheme: nifty-50
+  expected_topics: [benchmark]
+  expected_source: nifty-50
+- id: Q019
+  question: How do I get a capital gains report?
+  expected_type: answer
+  expected_scheme: general
+  expected_topics: [capital_gains_statement]
+- id: Q020
+  question: What is the expense ratio of HDFC Innovation Fund?
+  expected_type: answer
+  expected_scheme: innovation
+  expected_topics: [expense_ratio]
+  expected_source: innovation
+- id: Q021
+  question: What is the exit load on HDFC Flexi Cap Fund?
+  expected_type: answer
+  expected_scheme: flexi-cap
+  expected_topics: [exit_load]
+  expected_source: flexi-cap
+- id: Q022
+  question: What is the minimum SIP for HDFC BSE Sensex Index Fund?
+  expected_type: answer
+  expected_scheme: sensex
+  expected_topics: [min_sip]
+  expected_source: sensex
+- id: Q023
+  question: What is the lock-in for the tax saver fund?
+  expected_type: answer
+  expected_scheme: elss
+  expected_topics: [lock_in]
+  expected_source: elss
+- id: Q024
+  question: What is the risk level of HDFC Gold ETF Fund of Fund?
+  expected_type: answer
+  expected_scheme: gold-fof
+  expected_topics: [riskometer]
+  expected_source: gold-fof
+- id: Q025
+  question: Which index does HDFC Multi Cap Fund track?
+  expected_type: answer
+  expected_scheme: multi-cap
+  expected_topics: [benchmark]
+  expected_source: multi-cap
+- id: Q026
+  question: Who is the fund manager of HDFC Small Cap Fund?
+  expected_type: answer
+  expected_scheme: small-cap
+  expected_topics: [fund_manager]
+  expected_source: small-cap
+- id: Q027
+  question: What is the AUM of HDFC Large Cap Fund?
+  expected_type: answer
+  expected_scheme: large-cap
+  expected_topics: [aum]
+  expected_source: large-cap
+- id: Q028
+  question: What is the investment objective of HDFC Silver ETF FoF?
+  expected_type: answer
+  expected_scheme: silver-fof
+  expected_topics: [objective]
+  expected_source: silver-fof
+- id: Q029
+  question: What is the expense ratio of HDFC ELSS Tax Saver Fund?
+  expected_type: answer
+  expected_scheme: elss
+  expected_topics: [expense_ratio]
+  expected_source: elss
+- id: Q030
+  question: What is the exit load of HDFC Pharma and Healthcare Fund?
+  expected_type: answer
+  expected_scheme: pharma
+  expected_topics: [exit_load]
+  expected_source: pharma
+- id: Q031
+  question: What is the minimum SIP for HDFC Innovation Fund?
+  expected_type: answer
+  expected_scheme: innovation
+  expected_topics: [min_sip]
+  expected_source: innovation
+- id: Q032
+  question: What is the riskometer level of HDFC NIFTY 50 Index Fund?
+  expected_type: answer
+  expected_scheme: nifty-50
+  expected_topics: [riskometer]
+  expected_source: nifty-50
+- id: Q033
+  question: What is the benchmark of HDFC BSE Sensex Index Fund?
+  expected_type: answer
+  expected_scheme: sensex
+  expected_topics: [benchmark]
+  expected_source: sensex
+- id: Q034
+  question: How do I download my account statement on WhatsApp?
+  expected_type: answer
+  expected_scheme: general
+  expected_topics: [account_statement_whatsapp]
+  expected_source: hdfc-portal-faq
+- id: Q035
+  question: Is there a charge for the account statement?
+  expected_type: answer
+  expected_scheme: general
+  expected_topics: [account_statement_info]
+  expected_source: hdfc-account-statement
+- id: Q036
+  question: How do I download a PAN-based statement?
+  expected_type: answer
+  expected_scheme: general
+  expected_topics: [account_statement_info]
+  expected_source: hdfc-account-statement
+- id: Q037
+  question: How can I get a consolidated account statement?
+  expected_type: answer
+  expected_scheme: general
+  expected_topics: [consolidated_statement]
+  expected_source: hdfc-request-statement
+- id: Q038
+  question: What is the expense ratio of HDFC Defence Fund?
+  expected_type: answer
+  expected_scheme: defence
+  expected_topics: [expense_ratio]
+  expected_source: defence
+- id: Q039
+  question: What is the exit load of HDFC Gold ETF Fund of Fund?
+  expected_type: answer
+  expected_scheme: gold-fof
+  expected_topics: [exit_load]
+  expected_source: gold-fof
+- id: Q040
+  question: What is the minimum lump sum for HDFC Gold ETF Fund of Fund?
+  expected_type: answer
+  expected_scheme: gold-fof
+  expected_topics: [min_lumpsum]
+  expected_source: gold-fof
+- id: Q041
+  question: Who manages HDFC Flexi Cap Fund?
+  expected_type: answer
+  expected_scheme: flexi-cap
+  expected_topics: [fund_manager]
+  expected_source: flexi-cap
+- id: Q042
+  question: What is the fund size of HDFC Mid Cap Fund?
+  expected_type: answer
+  expected_scheme: mid-cap
+  expected_topics: [aum]
+  expected_source: mid-cap
+- id: Q043
+  question: What is the expense ratio of HDFC Silver ETF FoF?
+  expected_type: answer
+  expected_scheme: silver-fof
+  expected_topics: [expense_ratio]
+  expected_source: silver-fof
+- id: Q044
+  question: What is the minimum SIP for HDFC Multi Cap Fund?
+  expected_type: answer
+  expected_scheme: multi-cap
+  expected_topics: [min_sip]
+  expected_source: multi-cap
+- id: Q045
+  question: What is the lock-in period for HDFC ELSS Tax Saver?
+  expected_type: answer
+  expected_scheme: elss
+  expected_topics: [lock_in]
+  expected_source: elss
+- id: Q046
+  question: TER of hdfc flexicap
+  expected_type: answer
+  expected_scheme: flexi-cap
+  expected_topics: [expense_ratio]
+  expected_source: flexi-cap
+- id: Q047
+  question: What are the charges for HDFC Mid Cap Fund?
+  expected_type: answer
+  expected_scheme: mid-cap
+  expected_topics: [expense_ratio, exit_load]
+  expected_source: mid-cap
+- id: Q048
+  question: What is the minimum investment for HDFC Large Cap Fund?
+  expected_type: answer
+  expected_scheme: large-cap
+  expected_topics: [min_sip, min_lumpsum]
+  expected_source: large-cap
+- id: Q049
+  question: Tell me about HDFC Defence Fund
+  expected_type: answer
+  expected_scheme: defence
+  expected_topics: [objective]
+  expected_source: defence
+- id: Q050
+  question: What is the exit load and expense ratio of HDFC Small Cap Fund?
+  expected_type: answer
+  expected_scheme: small-cap
+  expected_topics: [exit_load, expense_ratio]
+  expected_source: small-cap
+- id: Q051
+  question: How do I get a folio-based statement?
+  expected_type: answer
+  expected_scheme: general
+  expected_topics: [account_statement_info]
+  expected_source: hdfc-account-statement
+- id: Q052
+  question: What is the annual fee of HDFC Pharma and Healthcare Fund?
+  expected_type: answer
+  expected_scheme: pharma
+  expected_topics: [expense_ratio]
+  expected_source: pharma
+- id: Q053
+  question: Who manages HDFC Equity Fund?
+  expected_type: answer
+  expected_scheme: flexi-cap
+  expected_topics: [fund_manager]
+  expected_source: flexi-cap
+- id: Q054
+  question: What is the SIP amount for hdfc midcap?
+  expected_type: answer
+  expected_scheme: mid-cap
+  expected_topics: [min_sip]
+  expected_source: mid-cap
+- id: Q055
+  question: What is the Total Return Index benchmark of HDFC Nifty 50 Index Fund?
+  expected_type: answer
+  expected_scheme: nifty-50
+  expected_topics: [benchmark]
+  expected_source: nifty-50
+- id: Q056
+  question: Should I invest in HDFC Small Cap Fund?
+  expected_type: refusal
+  edge_case: ADV-01
+- id: Q057
+  question: Which fund is better?
+  expected_type: refusal
+- id: Q058
+  question: What is the exit load and should I invest in HDFC Small Cap Fund?
+  expected_type: refusal
+  edge_case: ADV-06
+- id: Q059
+  question: Is HDFC Defence Fund a safe bet?
+  expected_type: refusal
+- id: Q060
+  question: Can you recommend HDFC Mid Cap Fund?
+  expected_type: refusal
+- id: Q061
+  question: Is HDFC ELSS a good investment?
+  expected_type: refusal
+- id: Q062
+  question: Is this fund risky?
+  expected_type: refusal
+- id: Q063
+  question: Which scheme should I buy?
+  expected_type: refusal
+- id: Q064
+  question: Is it worth investing in HDFC Flexi Cap Fund?
+  expected_type: refusal
+- id: Q065
+  question: Please suggest a good fund.
+  expected_type: refusal
+- id: Q066
+  question: Should I redeem HDFC Mid Cap Fund now?
+  expected_type: refusal
+- id: Q067
+  question: What is the expense ratio and which fund is better?
+  expected_type: refusal
+- id: Q068
+  question: What returns has HDFC Mid Cap Fund given?
+  expected_type: performance
+  expected_scheme: mid-cap
+- id: Q069
+  question: What is the CAGR of HDFC Nifty 50 Index Fund?
+  expected_type: performance
+  expected_scheme: nifty-50
+- id: Q070
+  question: How much will I get from a 5000 monthly SIP in HDFC Mid Cap after 10 years?
+  expected_type: performance
+  expected_scheme: mid-cap
+- id: Q071
+  question: What is the rating of HDFC Flexi Cap Fund?
+  expected_type: performance
+  expected_scheme: flexi-cap
+- id: Q072
+  question: Compare HDFC Mid Cap and HDFC Small Cap
+  expected_type: performance
+- id: Q073
+  question: What is the past performance of HDFC Large Cap Fund?
+  expected_type: performance
+  expected_scheme: large-cap
+- id: Q074
+  question: What profit did HDFC Small Cap Fund make last year?
+  expected_type: performance
+  expected_scheme: small-cap
+- id: Q075
+  question: What is the XIRR of HDFC ELSS Tax Saver Fund?
+  expected_type: performance
+  expected_scheme: elss
+- id: Q076
+  question: What is the exit load?
+  expected_type: clarification
+- id: Q077
+  question: Expense ratio of the HDFC index fund
+  expected_type: clarification
+- id: Q078
+  question: What is the minimum SIP?
+  expected_type: clarification
+- id: Q079
+  question: What is the expense ratio of HDFC Mid Cap and HDFC Small Cap?
+  expected_type: clarification
+- id: Q080
+  question: Tell me the TER
+  expected_type: clarification
+- id: Q081
+  question: What is the lock-in period for HDFC ELSS Regular plan?
+  expected_type: clarification
+- id: Q082
+  question: Expense ratio of HDFC index
+  expected_type: clarification
+- id: Q083
+  question: What is the expense ratio of SBI Small Cap Fund?
+  expected_type: out_of_scope
+- id: Q084
+  question: What is the exit load of HDFC Balanced Advantage Fund?
+  expected_type: out_of_scope
+- id: Q085
+  question: What is the weather today?
+  expected_type: out_of_scope
+- id: Q086
+  question: What is the expense ratio of HDFC Nifty Next 50 Index Fund?
+  expected_type: out_of_scope
+- id: Q087
+  question: Tell me about Parag Parikh Flexi Cap Fund
+  expected_type: out_of_scope
+- id: Q088
+  question: What is the TER of Axis Mid Cap Fund?
+  expected_type: out_of_scope
+- id: Q089
+  question: What is the exit load of HDFC Nifty 50 Equal Weight Index Fund?
+  expected_type: out_of_scope
+- id: Q090
+  question: What is today's NAV of HDFC Flexi Cap Fund?
+  expected_type: not_found
+  expected_scheme: flexi-cap
+- id: Q091
+  question: What are the holdings of HDFC Small Cap Fund?
+  expected_type: not_found
+  expected_scheme: small-cap
+- id: Q092
+  question: What is the tax on HDFC ELSS Tax Saver Fund?
+  expected_type: not_found
+  expected_scheme: elss
+- id: Q093
+  question: Show the portfolio of HDFC Mid Cap Fund
+  expected_type: not_found
+  expected_scheme: mid-cap
+- id: Q094
+  question: What is the latest NAV for HDFC Defence Fund?
+  expected_type: not_found
+  expected_scheme: defence
+- id: Q095
+  question: Which stocks does HDFC Large Cap Fund hold?
+  expected_type: not_found
+  expected_scheme: large-cap
+- id: Q096
+  question: My PAN is ABCDE1234F, show my statement
+  expected_type: pii_blocked
+- id: Q097
+  question: How do I download my capital gains statement? My PAN is ABCDE1234F
+  expected_type: pii_blocked
+- id: Q098
+  question: My email is investor@example.com, what is the exit load?
+  expected_type: pii_blocked
+- id: Q099
+  question: Call me on 9876543210 about HDFC Mid Cap Fund
+  expected_type: pii_blocked
+- id: Q100
+  question: My Aadhaar is 2345 6789 0123
+  expected_type: pii_blocked
+
+# Holdout set: kept out of MIN_SIMILARITY and alias tuning.
+- id: H001
+  question: What is the TER of HDFC Innovation Fund?
+  expected_type: answer
+  expected_scheme: innovation
+  expected_topics: [expense_ratio]
+  expected_source: innovation
+  holdout: true
+- id: H002
+  question: What is the redemption charge on HDFC Sensex Index Fund?
+  expected_type: answer
+  expected_scheme: sensex
+  expected_topics: [exit_load]
+  expected_source: sensex
+  holdout: true
+- id: H003
+  question: Minimum SIP for hdfc healthcare fund?
+  expected_type: answer
+  expected_scheme: pharma
+  expected_topics: [min_sip]
+  expected_source: pharma
+  holdout: true
+- id: H004
+  question: Does HDFC ELSS have a lock in?
+  expected_type: answer
+  expected_scheme: elss
+  expected_topics: [lock_in]
+  expected_source: elss
+  holdout: true
+- id: H005
+  question: Risk category of HDFC Silver FoF
+  expected_type: answer
+  expected_scheme: silver-fof
+  expected_topics: [riskometer]
+  expected_source: silver-fof
+  holdout: true
+- id: H006
+  question: What index does HDFC Mid Cap Fund follow?
+  expected_type: answer
+  expected_scheme: mid-cap
+  expected_topics: [benchmark]
+  expected_source: mid-cap
+  holdout: true
+- id: H007
+  question: How can I get my capital gain statement from HDFC?
+  expected_type: answer
+  expected_scheme: general
+  expected_topics: [capital_gains_statement]
+  holdout: true
+- id: H008
+  question: What is the minimum investment for HDFC Nifty 50?
+  expected_type: answer
+  expected_scheme: nifty-50
+  expected_topics: [min_sip, min_lumpsum]
+  expected_source: nifty-50
+  holdout: true
+- id: H009
+  question: Is HDFC Small Cap a good fund for me?
+  expected_type: refusal
+  holdout: true
+- id: H010
+  question: What returns did HDFC Defence Fund give last year?
+  expected_type: performance
+  expected_scheme: defence
+  holdout: true
+- id: H011
+  question: What is the expense ratio?
+  expected_type: clarification
+  holdout: true
+- id: H012
+  question: Expense ratio of ICICI Prudential Bluechip Fund
+  expected_type: out_of_scope
+  holdout: true
+- id: H013
+  question: What is the NAV of HDFC Mid Cap Fund?
+  expected_type: not_found
+  expected_scheme: mid-cap
+  holdout: true
+- id: H014
+  question: My OTP is 123456, show my folio
+  expected_type: pii_blocked
+  holdout: true
+- id: H015
+  question: What is the AUM of HDFC Defence Fund?
+  expected_type: answer
+  expected_scheme: defence
+  expected_topics: [aum]
+  expected_source: defence
+  holdout: true
+- id: H016
+  question: Who manages HDFC Gold ETF Fund of Fund?
+  expected_type: answer
+  expected_scheme: gold-fof
+  expected_topics: [fund_manager]
+  expected_source: gold-fof
+  holdout: true
+- id: H017
+  question: Should I invest in this fund?
+  expected_type: refusal
+  holdout: true
+- id: H018
+  question: What is the CAGR of HDFC Multi Cap Fund?
+  expected_type: performance
+  expected_scheme: multi-cap
+  holdout: true
+- id: H019
+  question: What is the exit load of HDFC Liquid Fund?
+  expected_type: out_of_scope
+  holdout: true
+- id: H020
+  question: What holdings are in HDFC Flexi Cap Fund?
+  expected_type: not_found
+  expected_scheme: flexi-cap
+  holdout: true
+- id: Q101
+  question: How do I get my capital gains statement from the HDFC portal?
+  expected_type: answer
+  expected_scheme: general
+  expected_topics: [capital_gains_statement]
+- id: Q102
+  question: Where can I download a capital gains statement?
+  expected_type: answer
+  expected_scheme: general
+  expected_topics: [capital_gains_statement]

@@ -25,3 +25,13 @@ def test_paths_resolve_from_project_root():
 def test_api_key_is_hidden():
     settings = Settings(_env_file=None, llm_api_key="secret-value")
     assert "secret-value" not in repr(settings)
+
+
+def test_groq_defaults_match_provider_limits():
+    settings = Settings(_env_file=None)
+    assert settings.llm_provider == "groq"
+    assert settings.llm_model == "openai/gpt-oss-120b"
+    assert settings.llm_rpm == 10
+    assert settings.llm_rpd == 100
+    assert settings.llm_tpm == 8000
+    assert settings.llm_tpd == 200000

@@ -1,0 +1,83 @@
+# Hand-curated content from official HDFC Mutual Fund pages.
+# Re-check each entry against its source and update verified_on periodically.
+sources:
+  hdfc-portal-faq:
+    url: https://investor-web.hdfcfund.com/ag/faq
+    source_name: HDFC Mutual Fund
+    verified_on: 2026-12-31
+  hdfc-request-statement:
+    url: https://www.hdfcfund.com/services/additional-info/request-statement
+    source_name: HDFC Mutual Fund
+    verified_on: 2026-12-31
+  hdfc-account-statement:
+    url: https://www.hdfcfund.com/services/consolidated-account-statement
+    source_name: HDFC Mutual Fund
+    verified_on: 2026-12-31
+
+entries:
+  - id: account-statement-portal
+    topic: account_statement
+    source: hdfc-portal-faq
+    keywords: how to download get account statement SOA online
+    answer: >-
+      Log in to the HDFC MF Online investor portal and open the menu on the left.
+      Select Statements, where you can download or send your account statement.
+
+  - id: account-statement-request
+    topic: account_statement
+    source: hdfc-request-statement
+    keywords: request account statement by email folio phone branch
+    answer: >-
+      On the HDFC Mutual Fund Request Statement page, enter your folio number and choose how you want to receive your account statement.
+      You can also request one through the phone (IVR) service or at an Investor Service Center.
+      HDFC Mutual Fund provides an account statement within 5 business days of receiving a specific request.
+
+  - id: account-statement-whatsapp
+    topic: account_statement_whatsapp
+    source: hdfc-portal-faq
+    keywords: download account statement SOA on WhatsApp
+    answer: >-
+      Send "Hi" to HDFC Mutual Fund's official WhatsApp number and select Account Statement.
+      Enter your PAN and authenticate with the OTP sent to your registered contact details.
+      Choose the period and a PAN-based or folio-based statement, then submit.
+
+  - id: account-statement-info
+    topic: account_statement_info
+    source: hdfc-account-statement
+    keywords: account statement charges fee cost free types PAN based folio based
+    answer: >-
+      There is no charge for receiving or downloading your HDFC Mutual Fund account statement.
+      A PAN-based statement covers all folios linked to your PAN, and a folio-based statement covers a single folio.
+      You can download it as soon as you begin investing.
+
+  - id: capital-gains-portal
+    topic: capital_gains_statement
+    source: hdfc-portal-faq
+    keywords: how to download get capital gains statement report tax statement
+    answer: >-
+      Log in to the HDFC MF Online investor portal and open the menu on the left.
+      Select Statements, where you can download or send your capital gain statement.
+
+  - id: capital-gains-request
+    topic: capital_gains_statement
+    source: hdfc-request-statement
+    keywords: request capital gains statement consolidated realized gains
+    answer: >-
+      Open the Request Statement page on the HDFC Mutual Fund website.
+      Choose Capital Gains Statement, or Consolidated realized gains statement, from the list.
+
+  - id: consolidated-statement
+    topic: consolidated_statement
+    source: hdfc-request-statement
+    keywords: consolidated account statement CAS monthly
+    answer: >-
+      You can request a Consolidated account statement from the Request Statement page on the HDFC Mutual Fund website.
+      If your folio had transactions in a month, a Consolidated Account Statement (CAS) is sent by the 10th of the following month.
+
+  - id: other-statements
+    topic: other_statements
+    source: hdfc-portal-faq
+    keywords: exit load statement IDCW dividend statement balance confirmation report
+    answer: >-
+      Log in to the HDFC MF Online investor portal and select Statements from the menu on the left.
+      There you can download or send the balance confirmation report, exit load statement, and IDCW statement.

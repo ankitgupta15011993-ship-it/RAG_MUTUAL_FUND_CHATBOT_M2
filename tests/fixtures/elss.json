@@ -1,0 +1,39 @@
+{
+  "expense_ratio": "1.18",
+  "exit_load": "Nil",
+  "return_stats": [
+    {
+      "risk": "Very High",
+      "return1y": 12.34
+    }
+  ],
+  "benchmark_name": "NIFTY 500 Total Return Index",
+  "min_sip_investment": 500,
+  "sip_allowed": true,
+  "min_investment_amount": 500,
+  "lumpsum_allowed": true,
+  "lock_in": {
+    "years": 3,
+    "months": 0,
+    "days": 0
+  },
+  "search_id": "hdfc-elss-tax-saver-fund-direct-plan-growth",
+  "amc": "HDFC",
+  "plan_type": "Direct",
+  "scheme_type": "Growth",
+  "closed_scheme": false,
+  "aum": 16845.53,
+  "description": "The scheme seeks to generate capital appreciation / income from a portfolio, comprising predominantly of equity & equity related instruments.",
+  "nfo_risk": "Moderately High",
+  "fund_manager": "Vinay Kulkarni",
+  "fund_manager_details": [
+    {
+      "person_name": "Amar Kalkundrikar"
+    },
+    {
+      "person_name": "Gopal Agrawal"
+    }
+  ],
+  "groww_rating": 4,
+  "nav": 987.65
+}

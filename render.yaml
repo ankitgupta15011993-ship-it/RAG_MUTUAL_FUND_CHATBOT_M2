@@ -1,0 +1,21 @@
+services:
+  - type: web
+    name: hdfc-mutual-fund-faq
+    runtime: docker
+    plan: free
+    dockerfilePath: ./Dockerfile
+    healthCheckPath: /api/v1/health
+    autoDeployTrigger: commit
+    envVars:
+      - key: LLM_API_KEY
+        sync: false
+      - key: LLM_PROVIDER
+        value: groq
+      - key: LLM_MODEL
+        value: openai/gpt-oss-120b
+      - key: FASTEMBED_CACHE_PATH
+        value: /app/.cache/fastembed
+      - key: EMBEDDING_THREADS
+        value: "1"
+      - key: EMBEDDING_BATCH_SIZE
+        value: "16"

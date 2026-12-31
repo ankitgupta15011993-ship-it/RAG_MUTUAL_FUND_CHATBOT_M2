@@ -10,6 +10,14 @@ __pycache__/
 *.py[cod]
 .pytest_cache/
 
+# Frontend build
+node_modules/
+
 # Generated at build time
 data/index/
 .cache/
+
+# Incomplete snapshot writes
+data/snapshots/.tmp-*
+data/snapshots/*.tmp
+data/processed/*.tmp

@@ -1,0 +1,39 @@
+{
+  "expense_ratio": "0.2",
+  "exit_load": "Exit load of 1%, if redeemed within 15 days.",
+  "return_stats": [
+    {
+      "risk": "High",
+      "return1y": 12.34
+    }
+  ],
+  "benchmark_name": "Domestic Price of Gold",
+  "min_sip_investment": 0,
+  "sip_allowed": false,
+  "min_investment_amount": 0,
+  "lumpsum_allowed": false,
+  "lock_in": {
+    "years": null,
+    "months": null,
+    "days": null
+  },
+  "search_id": "hdfc-gold-etf-fund-of-fund-direct-plan-growth",
+  "amc": "HDFC",
+  "plan_type": "Direct",
+  "scheme_type": "Growth",
+  "closed_scheme": false,
+  "aum": 10098.54,
+  "description": "The Scheme seeks to generate capital appreciation by investing in units of HDFC Gold Exchange Traded Fund.",
+  "nfo_risk": "Moderately High Riskometer",
+  "fund_manager": "Krishan Daga",
+  "fund_manager_details": [
+    {
+      "person_name": "Arun Agarwal"
+    },
+    {
+      "person_name": "Nandita Menezes"
+    }
+  ],
+  "groww_rating": 4,
+  "nav": 987.65
+}

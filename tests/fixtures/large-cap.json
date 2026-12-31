@@ -1,0 +1,42 @@
+{
+  "expense_ratio": "1.0",
+  "exit_load": "Exit load of 1% if redeemed within 1 year",
+  "return_stats": [
+    {
+      "risk": "Very High",
+      "return1y": 12.34
+    }
+  ],
+  "benchmark_name": "NIFTY 100 Total Return Index",
+  "min_sip_investment": 100,
+  "sip_allowed": true,
+  "min_investment_amount": 100,
+  "lumpsum_allowed": true,
+  "lock_in": {
+    "years": null,
+    "months": null,
+    "days": null
+  },
+  "search_id": "hdfc-large-cap-fund-direct-growth",
+  "amc": "HDFC",
+  "plan_type": "Direct",
+  "scheme_type": "Growth",
+  "closed_scheme": false,
+  "aum": 41863.23,
+  "description": "The scheme seeks to provide long-term capital appreciation/income by investing predominantly in Large-Cap companies.",
+  "nfo_risk": "Moderately High Riskometer",
+  "fund_manager": "Prashant Jain",
+  "fund_manager_details": [
+    {
+      "person_name": "Rahul Baijal"
+    },
+    {
+      "person_name": "Bhagyesh Kagalkar"
+    },
+    {
+      "person_name": "Gopal Agrawal"
+    }
+  ],
+  "groww_rating": 4,
+  "nav": 987.65
+}

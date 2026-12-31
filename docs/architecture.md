@@ -305,7 +305,7 @@ For `BAAI/bge-small-en-v1.5`, FastEmbed's `query_embed()` and `passage_embed()` 
 
 - Create the collection with cosine distance and no default embedding function.
 - Pass precomputed vectors through `embeddings` when adding and `query_embeddings` when searching, so ChromaDB never loads its own model.
-- Build in a temporary directory and move it into place when complete.
+- Build in place and write a `complete.json` marker last, because ChromaDB keeps files locked on Windows. An index without a matching marker is rebuilt.
 
 The Docker build runs this command. At startup, the app runs the same code automatically if the index for the active snapshot is missing or incomplete.
 
@@ -464,7 +464,7 @@ These options come from Groq's [reasoning](https://console.groq.com/docs/reasoni
 
 **Quota and failure handling**
 
-`app/llm/quota.py` enforces the provider limits across all users: 8 requests per minute, 100 requests per day, 8,000 tokens per minute, and 200,000 tokens per day.
+`app/llm/quota.py` enforces the provider limits across all users: 10 requests per minute, 100 requests per day, 8,000 tokens per minute, and 200,000 tokens per day.
 
 - Before each call, reserve one request plus the estimated prompt tokens and the full 700 completion tokens. Correct the count from actual usage afterward.
 - Keep the prompt near 600 tokens or fewer. At about 1,300 reserved tokens per call, the token limit allows roughly six calls per minute, so it is reached before the request limit.
@@ -687,7 +687,7 @@ LLM_TEMPERATURE=0.5
 LLM_CLASSIFIER_ENABLED=false
 
 # Groq limits, shared by all users
-LLM_RPM=8
+LLM_RPM=10
 LLM_RPD=100
 LLM_TPM=8000
 LLM_TPD=200000

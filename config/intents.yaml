@@ -1,0 +1,324 @@
+# Rule-based intent and topic patterns. Phrases are matched case-insensitively
+# on word boundaries after punctuation is stripped.
+
+advisory:
+  - should i
+  - should we
+  - is it good
+  - is this good
+  - is it a good
+  - good investment
+  - good fund
+  - best
+  - better
+  - recommend
+  - recommendation
+  - worth
+  - worth investing
+  - safe to invest
+  - is it safe
+  - safe bet
+  - safe
+  - which fund
+  - which scheme
+  - suggest
+  - suggestion
+  - will it go up
+  - will it rise
+  - buy or sell
+  - should i invest
+  - should i buy
+  - should i redeem
+  - is this fund risky
+  - is it risky
+  - risky to invest
+  - too risky
+  - advise
+  - advice
+  - opinion
+
+performance:
+  - return
+  - returns
+  - cagr
+  - xirr
+  - performance
+  - profit
+  - profits
+  - how much will i get
+  - how much will i gain
+  - rating
+  - ratings
+  - alpha
+  - compare
+  - comparison
+  - versus
+  - vs
+  - historical return
+  - past return
+  - annualised
+  - annualized
+
+# Removed before advisory/performance checks so statement and benchmark wording
+# is not treated as a returns question.
+performance_exceptions:
+  - capital gains statement
+  - capital gain statement
+  - tax return statement
+  - total return index
+  - tri
+
+advisory_exceptions: []
+
+topics:
+  expense_ratio:
+    - expense ratio
+    - total expense ratio
+    - ter
+    - annual fee
+    - management fee
+    - charges
+    - charge
+    - fees
+    - fee
+    - cost
+    - yearly charges
+  exit_load:
+    - exit load
+    - exitload
+    - redemption charge
+    - withdrawal penalty
+    - early exit
+  min_sip:
+    - minimum sip
+    - min sip
+    - sip amount
+    - sip minimum
+    - systematic investment
+    - monthly sip
+    - sip
+  min_lumpsum:
+    - minimum lump sum
+    - min lumpsum
+    - lump sum
+    - lumpsum
+    - one time investment
+    - one-time investment
+    - minimum investment
+    - minimum purchase
+  lock_in:
+    - lock-in
+    - lock in
+    - lockin
+    - lock-in period
+    - holding period
+  riskometer:
+    - riskometer
+    - risk meter
+    - risk level
+    - risk category
+    - risk label
+  benchmark:
+    - benchmark
+    - benchmark index
+    - reference index
+    - total return index
+    - tri
+    - which index
+    - what index
+    - index does
+    - tracks
+  fund_manager:
+    - fund manager
+    - fund managers
+    - who manages
+    - managed by
+    - manager
+  aum:
+    - aum
+    - assets under management
+    - fund size
+    - corpus size
+  objective:
+    - investment objective
+    - objective
+    - what does the fund invest
+    - what does it invest
+    - about the scheme
+    - about the fund
+  account_statement:
+    - account statement
+    - soa
+    - download statement
+    - download my statement
+    - get my statement
+  capital_gains_statement:
+    - capital gains statement
+    - capital gain statement
+    - capital gains report
+    - capital gain report
+    - tax statement
+  consolidated_statement:
+    - consolidated account statement
+    - consolidated statement
+    - cas
+  other_statements:
+    - idcw statement
+    - dividend statement
+    - balance confirmation
+    - exit load statement
+  account_statement_whatsapp:
+    - whatsapp
+    - whats app
+    - whatsapp statement
+  account_statement_info:
+    - pan based
+    - pan-based
+    - folio based
+    - folio-based
+    - statement charge
+    - statement charges
+    - charge for the account statement
+    - charge for account statement
+    - charges for the account statement
+    - charges for account statement
+    - free account statement
+    - account statement free
+  statements:
+    - statement
+    - statements
+
+general_topics:
+  - account_statement
+  - account_statement_whatsapp
+  - account_statement_info
+  - capital_gains_statement
+  - consolidated_statement
+  - other_statements
+  - statements
+
+# Cost or fund-type wording selects the AMFI educational link on refusals.
+refusal_amfi_signals:
+  - expense
+  - ter
+  - fee
+  - fees
+  - charge
+  - charges
+  - cost
+  - costs
+  - equity
+  - debt
+  - hybrid
+  - index fund
+  - elss
+  - sectoral
+  - thematic
+  - fund of fund
+  - etf
+  - liquid
+  - overnight
+  - large cap
+  - mid cap
+  - small cap
+  - flexi cap
+  - multi cap
+
+other_amcs:
+  - sbi
+  - icici
+  - icici prudential
+  - axis
+  - nippon
+  - nippon india
+  - parag parikh
+  - ppfas
+  - uti
+  - kotak
+  - mirae
+  - mirae asset
+  - dsp
+  - aditya birla
+  - birla sun life
+  - tata
+  - canara robeco
+  - canara
+  - motilal
+  - motilal oswal
+  - quant
+  - bandhan
+  - hsbc
+  - franklin
+  - franklin templeton
+  - edelweiss
+  - invesco
+  - lic
+  - mahindra
+  - union
+  - baroda
+  - bnp paribas
+  - sundaram
+  - pgim
+  - jm financial
+  - iti
+  - navi
+  - whiteoak
+  - helios
+  - zerodha
+  - bajaj
+  - 360 one
+  - trust
+  - samco
+  - quant mutual
+
+unsupported_hdfc:
+  - nifty next 50
+  - next 50
+  - equal weight
+  - equalweight
+  - large and mid cap
+  - large mid cap
+  - balanced advantage
+  - nifty 500
+  - nifty500
+  - nifty midcap 150
+  - nifty mid cap 150
+  - banking and financial
+  - hybrid fund
+  - liquid fund
+  - overnight fund
+  - arbitrage
+  - focused 30
+  - focused fund
+  - dividend yield
+  - retirement savings
+  - childrens fund
+  - children's fund
+  - housing opportunities
+  - capital builder
+  - corporate bond
+  - short term debt
+  - hdfc bank
+  - nifty bank
+  - nifty it
+
+unsupported_plans:
+  - regular plan
+  - regular
+  - idcw
+  - income distribution
+
+ambiguous:
+  index fund:
+    - nifty-50
+    - sensex
+  hdfc index:
+    - nifty-50
+    - sensex
+  hdfc index fund:
+    - nifty-50
+    - sensex
+
+lock_in_default_scheme: elss
+fuzzy_threshold: 88
+fuzzy_lead: 4

@@ -1,0 +1,52 @@
+name: Ingest mutual fund snapshots
+on:
+  schedule:
+    - cron: "0 5 * * *"   # 10:30 AM IST
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: ingest
+  cancel-in-progress: false
+
+jobs:
+  ingest:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    permissions:
+      contents: write
+    steps:
+      - name: Check out the default branch
+        uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.repository.default_branch }}
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install ingestion dependencies
+        run: pip install -r requirements-ingest.txt
+
+      - name: Run ingestion
+        run: python -m app.ingest
+
+      - name: Commit snapshot changes
+        run: |
+          git add -- data/processed data/snapshots
+          if git diff --cached --quiet; then
+            echo "No snapshot files changed."
+            exit 0
+          fi
+          extra=$(git diff --cached --name-only | grep -Ev '^(data/processed/|data/snapshots/)' || true)
+          if [ -n "$extra" ]; then
+            echo "Refusing to commit files outside the snapshot paths:"
+            echo "$extra"
+            exit 1
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          snapshot=$(tr -d '\r\n' < data/snapshots/CURRENT)
+          git commit -m "Update mutual fund snapshot to ${snapshot}"
+          git push
