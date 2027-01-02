@@ -4,7 +4,7 @@
     "benchmark": "NIFTY Midcap 150 Total Return Index",
     "exit_load": "Exit load of 1% if redeemed within 1 year",
     "expense_ratio": 0.73,
-    "fetched_on": "2026-12-31",
+    "fetched_on": "2027-01-02",
     "fund_managers": [
       "Bhagyesh Kagalkar",
       "Chirag Setalvad",
@@ -26,7 +26,7 @@
     "benchmark": "BSE 250 SmallCap Total Return Index",
     "exit_load": "Exit load of 1% if redeemed within 1 year",
     "expense_ratio": 0.78,
-    "fetched_on": "2026-12-31",
+    "fetched_on": "2027-01-02",
     "fund_managers": [
       "Bhagyesh Kagalkar",
       "Chirag Setalvad",
@@ -49,7 +49,7 @@
     "benchmark": "NIFTY 100 Total Return Index",
     "exit_load": "Exit load of 1% if redeemed within 1 year",
     "expense_ratio": 1.0,
-    "fetched_on": "2026-12-31",
+    "fetched_on": "2027-01-02",
     "fund_managers": [
       "Bhagyesh Kagalkar",
       "Gopal Agrawal",
@@ -71,7 +71,7 @@
     "benchmark": "Domestic Price of Silver",
     "exit_load": "Exit load of 1%, if redeemed within 15 days",
     "expense_ratio": 0.22,
-    "fetched_on": "2026-12-31",
+    "fetched_on": "2027-01-02",
     "fund_managers": [
       "Arun Agarwal",
       "Nandita Menezes"
@@ -92,7 +92,7 @@
     "benchmark": "Nifty 500 Multicap 50:25:25 Total Return Index",
     "exit_load": "Exit load of 1% if redeemed within 1 year",
     "expense_ratio": 0.94,
-    "fetched_on": "2026-12-31",
+    "fetched_on": "2027-01-02",
     "fund_managers": [
       "Amar Kalkundrikar",
       "Bhagyesh Kagalkar",
@@ -113,8 +113,8 @@
     "aum_crore": 4311.15,
     "benchmark": "BSE Healthcare Total Return Index",
     "exit_load": "Exit load of 1%, if redeemed within 30 days",
-    "expense_ratio": 1.03,
-    "fetched_on": "2026-12-31",
+    "expense_ratio": 1.02,
+    "fetched_on": "2027-01-02",
     "fund_managers": [
       "Bhagyesh Kagalkar",
       "Gopal Agrawal",
@@ -136,7 +136,7 @@
     "benchmark": "NIFTY 500 Total Return Index",
     "exit_load": "Exit load of 1% if redeemed within 1 year",
     "expense_ratio": 0.74,
-    "fetched_on": "2026-12-31",
+    "fetched_on": "2027-01-02",
     "fund_managers": [
       "Amit Ganatra",
       "Bhagyesh Kagalkar",
@@ -158,7 +158,7 @@
     "benchmark": "Nifty India Defence Total Return Index",
     "exit_load": "Exit load of 1%, if redeemed within 1 year",
     "expense_ratio": 0.88,
-    "fetched_on": "2026-12-31",
+    "fetched_on": "2027-01-02",
     "fund_managers": [
       "Bhagyesh Kagalkar",
       "Gopal Agrawal",
@@ -181,7 +181,7 @@
     "benchmark": "NIFTY 500 Total Return Index",
     "exit_load": "Exit load of 1%, if redeemed within 1 month",
     "expense_ratio": 0.99,
-    "fetched_on": "2026-12-31",
+    "fetched_on": "2027-01-02",
     "fund_managers": [
       "Amit Sinha",
       "Bhagyesh Kagalkar",
@@ -203,7 +203,7 @@
     "benchmark": "NIFTY 50 Total Return Index",
     "exit_load": "Exit load of 0.25% if redeemed within 3 days",
     "expense_ratio": 0.29,
-    "fetched_on": "2026-12-31",
+    "fetched_on": "2027-01-02",
     "fund_managers": [
       "Arun Agarwal",
       "Nandita Menezes"
@@ -224,7 +224,7 @@
     "benchmark": "Domestic Price of Gold",
     "exit_load": "Exit load of 1%, if redeemed within 15 days",
     "expense_ratio": 0.2,
-    "fetched_on": "2026-12-31",
+    "fetched_on": "2027-01-02",
     "fund_managers": [
       "Arun Agarwal",
       "Nandita Menezes"
@@ -245,7 +245,7 @@
     "benchmark": "BSE Sensex Total Return Index",
     "exit_load": "Exit load of 0.25% if redeemed within 3 days",
     "expense_ratio": 0.23,
-    "fetched_on": "2026-12-31",
+    "fetched_on": "2027-01-02",
     "fund_managers": [
       "Arun Agarwal",
       "Nandita Menezes"
@@ -266,7 +266,7 @@
     "benchmark": "NIFTY 500 Total Return Index",
     "exit_load": "Nil",
     "expense_ratio": 1.18,
-    "fetched_on": "2026-12-31",
+    "fetched_on": "2027-01-02",
     "fund_managers": [
       "Amar Kalkundrikar",
       "Gopal Agrawal"

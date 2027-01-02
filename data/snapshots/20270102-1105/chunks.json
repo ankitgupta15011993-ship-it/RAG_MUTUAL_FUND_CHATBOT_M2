@@ -2,7 +2,7 @@
   {
     "chunk_id": "mid-cap:expense_ratio",
     "fallback_answer": "The expense ratio of HDFC Mid Cap Fund Direct Growth is 0.73%.",
-    "last_updated": "2026-12-31",
+    "last_updated": "2027-01-02",
     "scheme_id": "mid-cap",
     "source_id": "mid-cap",
     "source_name": "Groww",
@@ -13,7 +13,7 @@
   {
     "chunk_id": "mid-cap:exit_load",
     "fallback_answer": "For HDFC Mid Cap Fund Direct Growth: Exit load of 1% if redeemed within 1 year.",
-    "last_updated": "2026-12-31",
+    "last_updated": "2027-01-02",
     "scheme_id": "mid-cap",
     "source_id": "mid-cap",
     "source_name": "Groww",
@@ -24,7 +24,7 @@
   {
     "chunk_id": "mid-cap:min_sip",
     "fallback_answer": "The minimum SIP amount for HDFC Mid Cap Fund Direct Growth is ₹100.",
-    "last_updated": "2026-12-31",
+    "last_updated": "2027-01-02",
     "scheme_id": "mid-cap",
     "source_id": "mid-cap",
     "source_name": "Groww",
@@ -35,7 +35,7 @@
   {
     "chunk_id": "mid-cap:min_lumpsum",
     "fallback_answer": "The minimum lump sum investment amount for HDFC Mid Cap Fund Direct Growth is ₹100.",
-    "last_updated": "2026-12-31",
+    "last_updated": "2027-01-02",
     "scheme_id": "mid-cap",
     "source_id": "mid-cap",
     "source_name": "Groww",
@@ -46,7 +46,7 @@
   {
     "chunk_id": "mid-cap:lock_in",
     "fallback_answer": "Groww lists no lock-in period for HDFC Mid Cap Fund Direct Growth.",
-    "last_updated": "2026-12-31",
+    "last_updated": "2027-01-02",
     "scheme_id": "mid-cap",
     "source_id": "mid-cap",
     "source_name": "Groww",
@@ -57,7 +57,7 @@
   {
     "chunk_id": "mid-cap:riskometer",
     "fallback_answer": "The riskometer level of HDFC Mid Cap Fund Direct Growth is Very High.",
-    "last_updated": "2026-12-31",
+    "last_updated": "2027-01-02",
     "scheme_id": "mid-cap",
     "source_id": "mid-cap",
     "source_name": "Groww",
@@ -68,7 +68,7 @@
   {
     "chunk_id": "mid-cap:benchmark",
     "fallback_answer": "The benchmark of HDFC Mid Cap Fund Direct Growth is NIFTY Midcap 150 Total Return Index.",
-    "last_updated": "2026-12-31",
+    "last_updated": "2027-01-02",
     "scheme_id": "mid-cap",
     "source_id": "mid-cap",
     "source_name": "Groww",
@@ -79,7 +79,7 @@
   {
     "chunk_id": "mid-cap:fund_manager",
     "fallback_answer": "The fund managers of HDFC Mid Cap Fund Direct Growth are Bhagyesh Kagalkar, Chirag Setalvad and Gopal Agrawal.",
-    "last_updated": "2026-12-31",
+    "last_updated": "2027-01-02",
     "scheme_id": "mid-cap",
     "source_id": "mid-cap",
     "source_name": "Groww",
@@ -90,7 +90,7 @@
   {
     "chunk_id": "mid-cap:aum",
     "fallback_answer": "The fund size (AUM) of HDFC Mid Cap Fund is ₹109,847.79 crore.",
-    "last_updated": "2026-12-31",
+    "last_updated": "2027-01-02",
     "scheme_id": "mid-cap",
     "source_id": "mid-cap",
     "source_name": "Groww",
@@ -101,7 +101,7 @@
   {
     "chunk_id": "mid-cap:objective",
     "fallback_answer": "Investment objective of HDFC Mid Cap Fund: The scheme seeks to provide long-term capital appreciation/income by investing predominantly in Mid-Cap companies.",
-    "last_updated": "2026-12-31",
+    "last_updated": "2027-01-02",
     "scheme_id": "mid-cap",
     "source_id": "mid-cap",
     "source_name": "Groww",
@@ -112,7 +112,7 @@
   {
     "chunk_id": "small-cap:expense_ratio",
     "fallback_answer": "The expense ratio of HDFC Small Cap Fund Direct Growth is 0.78%.",
-    "last_updated": "2026-12-31",
+    "last_updated": "2027-01-02",
     "scheme_id": "small-cap",
     "source_id": "small-cap",
     "source_name": "Groww",
@@ -123,7 +123,7 @@
   {
     "chunk_id": "small-cap:exit_load",
     "fallback_answer": "For HDFC Small Cap Fund Direct Growth: Exit load of 1% if redeemed within 1 year.",
-    "last_updated": "2026-12-31",
+    "last_updated": "2027-01-02",
     "scheme_id": "small-cap",
     "source_id": "small-cap",
     "source_name": "Groww",
@@ -134,7 +134,7 @@
   {
     "chunk_id": "small-cap:min_sip",
     "fallback_answer": "The minimum SIP amount for HDFC Small Cap Fund Direct Growth is ₹100.",
-    "last_updated": "2026-12-31",
+    "last_updated": "2027-01-02",
     "scheme_id": "small-cap",
     "source_id": "small-cap",
     "source_name": "Groww",
@@ -145,7 +145,7 @@
   {
     "chunk_id": "small-cap:min_lumpsum",
     "fallback_answer": "The minimum lump sum investment amount for HDFC Small Cap Fund Direct Growth is ₹100.",
-    "last_updated": "2026-12-31",
+    "last_updated": "2027-01-02",
     "scheme_id": "small-cap",
     "source_id": "small-cap",
     "source_name": "Groww",
@@ -156,7 +156,7 @@
   {
     "chunk_id": "small-cap:lock_in",
     "fallback_answer": "Groww lists no lock-in period for HDFC Small Cap Fund Direct Growth.",
-    "last_updated": "2026-12-31",
+    "last_updated": "2027-01-02",
     "scheme_id": "small-cap",
     "source_id": "small-cap",
     "source_name": "Groww",
@@ -167,7 +167,7 @@
   {
     "chunk_id": "small-cap:riskometer",
     "fallback_answer": "The riskometer level of HDFC Small Cap Fund Direct Growth is Very High.",
-    "last_updated": "2026-12-31",
+    "last_updated": "2027-01-02",
     "scheme_id": "small-cap",
     "source_id": "small-cap",
     "source_name": "Groww",
@@ -178,7 +178,7 @@
   {
     "chunk_id": "small-cap:benchmark",
     "fallback_answer": "The benchmark of HDFC Small Cap Fund Direct Growth is BSE 250 SmallCap Total Return Index.",
-    "last_updated": "2026-12-31",
+    "last_updated": "2027-01-02",
     "scheme_id": "small-cap",
     "source_id": "small-cap",
     "source_name": "Groww",
@@ -189,7 +189,7 @@
   {
     "chunk_id": "small-cap:fund_manager",
     "fallback_answer": "The fund managers of HDFC Small Cap Fund Direct Growth are Bhagyesh Kagalkar, Chirag Setalvad, Gopal Agrawal and Harish Bihani.",
-    "last_updated": "2026-12-31",
+    "last_updated": "2027-01-02",
     "scheme_id": "small-cap",
     "source_id": "small-cap",
     "source_name": "Groww",
@@ -200,7 +200,7 @@
   {
     "chunk_id": "small-cap:aum",
     "fallback_answer": "The fund size (AUM) of HDFC Small Cap Fund is ₹40,825.89 crore.",
-    "last_updated": "2026-12-31",
+    "last_updated": "2027-01-02",
     "scheme_id": "small-cap",
     "source_id": "small-cap",
     "source_name": "Groww",
@@ -211,7 +211,7 @@
   {
     "chunk_id": "small-cap:objective",
     "fallback_answer": "Investment objective of HDFC Small Cap Fund: The scheme seeks to provide long-term capital appreciation /income by investing predominantly in Small-Cap companies.",
-    "last_updated": "2026-12-31",
+    "last_updated": "2027-01-02",
     "scheme_id": "small-cap",
     "source_id": "small-cap",
     "source_name": "Groww",
@@ -222,7 +222,7 @@
   {
     "chunk_id": "large-cap:expense_ratio",
     "fallback_answer": "The expense ratio of HDFC Large Cap Fund Direct Growth is 1%.",
-    "last_updated": "2026-12-31",
+    "last_updated": "2027-01-02",
     "scheme_id": "large-cap",
     "source_id": "large-cap",
     "source_name": "Groww",
@@ -233,7 +233,7 @@
   {
     "chunk_id": "large-cap:exit_load",
     "fallback_answer": "For HDFC Large Cap Fund Direct Growth: Exit load of 1% if redeemed within 1 year.",
-    "last_updated": "2026-12-31",
+    "last_updated": "2027-01-02",
     "scheme_id": "large-cap",
     "source_id": "large-cap",
     "source_name": "Groww",
@@ -244,7 +244,7 @@
   {
     "chunk_id": "large-cap:min_sip",
     "fallback_answer": "The minimum SIP amount for HDFC Large Cap Fund Direct Growth is ₹100.",
-    "last_updated": "2026-12-31",
+    "last_updated": "2027-01-02",
     "scheme_id": "large-cap",
     "source_id": "large-cap",
     "source_name": "Groww",
@@ -255,7 +255,7 @@
   {
     "chunk_id": "large-cap:min_lumpsum",
     "fallback_answer": "The minimum lump sum investment amount for HDFC Large Cap Fund Direct Growth is ₹100.",
-    "last_updated": "2026-12-31",
+    "last_updated": "2027-01-02",
     "scheme_id": "large-cap",
     "source_id": "large-cap",
     "source_name": "Groww",
@@ -266,7 +266,7 @@
   {
     "chunk_id": "large-cap:lock_in",
     "fallback_answer": "Groww lists no lock-in period for HDFC Large Cap Fund Direct Growth.",
-    "last_updated": "2026-12-31",
+    "last_updated": "2027-01-02",
     "scheme_id": "large-cap",
     "source_id": "large-cap",
     "source_name": "Groww",
@@ -277,7 +277,7 @@
   {
     "chunk_id": "large-cap:riskometer",
     "fallback_answer": "The riskometer level of HDFC Large Cap Fund Direct Growth is Very High.",
-    "last_updated": "2026-12-31",
+    "last_updated": "2027-01-02",
     "scheme_id": "large-cap",
     "source_id": "large-cap",
     "source_name": "Groww",
@@ -288,7 +288,7 @@
   {
     "chunk_id": "large-cap:benchmark",
     "fallback_answer": "The benchmark of HDFC Large Cap Fund Direct Growth is NIFTY 100 Total Return Index.",
-    "last_updated": "2026-12-31",
+    "last_updated": "2027-01-02",
     "scheme_id": "large-cap",
     "source_id": "large-cap",
     "source_name": "Groww",
@@ -299,7 +299,7 @@
   {
     "chunk_id": "large-cap:fund_manager",
     "fallback_answer": "The fund managers of HDFC Large Cap Fund Direct Growth are Bhagyesh Kagalkar, Gopal Agrawal and Rahul Baijal.",
-    "last_updated": "2026-12-31",
+    "last_updated": "2027-01-02",
     "scheme_id": "large-cap",
     "source_id": "large-cap",
     "source_name": "Groww",
@@ -310,7 +310,7 @@
   {
     "chunk_id": "large-cap:aum",
     "fallback_answer": "The fund size (AUM) of HDFC Large Cap Fund is ₹41,863.23 crore.",
-    "last_updated": "2026-12-31",
+    "last_updated": "2027-01-02",
     "scheme_id": "large-cap",
     "source_id": "large-cap",
     "source_name": "Groww",
@@ -321,7 +321,7 @@
   {
     "chunk_id": "large-cap:objective",
     "fallback_answer": "Investment objective of HDFC Large Cap Fund: The scheme seeks to provide long-term capital appreciation/income by investing predominantly in Large-Cap companies.",
-    "last_updated": "2026-12-31",
+    "last_updated": "2027-01-02",
     "scheme_id": "large-cap",
     "source_id": "large-cap",
     "source_name": "Groww",
@@ -332,7 +332,7 @@
   {
     "chunk_id": "silver-fof:expense_ratio",
     "fallback_answer": "The expense ratio of HDFC Silver ETF FoF Direct Growth is 0.22%.",
-    "last_updated": "2026-12-31",
+    "last_updated": "2027-01-02",
     "scheme_id": "silver-fof",
     "source_id": "silver-fof",
     "source_name": "Groww",
@@ -343,7 +343,7 @@
   {
     "chunk_id": "silver-fof:exit_load",
     "fallback_answer": "For HDFC Silver ETF FoF Direct Growth: Exit load of 1%, if redeemed within 15 days.",
-    "last_updated": "2026-12-31",
+    "last_updated": "2027-01-02",
     "scheme_id": "silver-fof",
     "source_id": "silver-fof",
     "source_name": "Groww",
@@ -354,7 +354,7 @@
   {
     "chunk_id": "silver-fof:min_sip",
     "fallback_answer": "The minimum SIP amount for HDFC Silver ETF FoF Direct Growth is ₹100.",
-    "last_updated": "2026-12-31",
+    "last_updated": "2027-01-02",
     "scheme_id": "silver-fof",
     "source_id": "silver-fof",
     "source_name": "Groww",
@@ -365,7 +365,7 @@
   {
     "chunk_id": "silver-fof:min_lumpsum",
     "fallback_answer": "The minimum lump sum investment amount for HDFC Silver ETF FoF Direct Growth is ₹100.",
-    "last_updated": "2026-12-31",
+    "last_updated": "2027-01-02",
     "scheme_id": "silver-fof",
     "source_id": "silver-fof",
     "source_name": "Groww",
@@ -376,7 +376,7 @@
   {
     "chunk_id": "silver-fof:lock_in",
     "fallback_answer": "Groww lists no lock-in period for HDFC Silver ETF FoF Direct Growth.",
-    "last_updated": "2026-12-31",
+    "last_updated": "2027-01-02",
     "scheme_id": "silver-fof",
     "source_id": "silver-fof",
     "source_name": "Groww",
@@ -387,7 +387,7 @@
   {
     "chunk_id": "silver-fof:riskometer",
     "fallback_answer": "The riskometer level of HDFC Silver ETF FoF Direct Growth is Very High.",
-    "last_updated": "2026-12-31",
+    "last_updated": "2027-01-02",
     "scheme_id": "silver-fof",
     "source_id": "silver-fof",
     "source_name": "Groww",
@@ -398,7 +398,7 @@
   {
     "chunk_id": "silver-fof:benchmark",
     "fallback_answer": "The benchmark of HDFC Silver ETF FoF Direct Growth is Domestic Price of Silver.",
-    "last_updated": "2026-12-31",
+    "last_updated": "2027-01-02",
     "scheme_id": "silver-fof",
     "source_id": "silver-fof",
     "source_name": "Groww",
@@ -409,7 +409,7 @@
   {
     "chunk_id": "silver-fof:fund_manager",
     "fallback_answer": "The fund managers of HDFC Silver ETF FoF Direct Growth are Arun Agarwal and Nandita Menezes.",
-    "last_updated": "2026-12-31",
+    "last_updated": "2027-01-02",
     "scheme_id": "silver-fof",
     "source_id": "silver-fof",
     "source_name": "Groww",
@@ -420,7 +420,7 @@
   {
     "chunk_id": "silver-fof:aum",
     "fallback_answer": "The fund size (AUM) of HDFC Silver ETF FoF is ₹3,222.10 crore.",
-    "last_updated": "2026-12-31",
+    "last_updated": "2027-01-02",
     "scheme_id": "silver-fof",
     "source_id": "silver-fof",
     "source_name": "Groww",
@@ -431,7 +431,7 @@
   {
     "chunk_id": "silver-fof:objective",
     "fallback_answer": "Investment objective of HDFC Silver ETF FoF: The scheme is seek to capital appreciation by investing in units of HDFC Silver ETF (HSETF).",
-    "last_updated": "2026-12-31",
+    "last_updated": "2027-01-02",
     "scheme_id": "silver-fof",
     "source_id": "silver-fof",
     "source_name": "Groww",
@@ -442,7 +442,7 @@
   {
     "chunk_id": "multi-cap:expense_ratio",
     "fallback_answer": "The expense ratio of HDFC Multi Cap Fund Direct Growth is 0.94%.",
-    "last_updated": "2026-12-31",
+    "last_updated": "2027-01-02",
     "scheme_id": "multi-cap",
     "source_id": "multi-cap",
     "source_name": "Groww",
@@ -453,7 +453,7 @@
   {
     "chunk_id": "multi-cap:exit_load",
     "fallback_answer": "For HDFC Multi Cap Fund Direct Growth: Exit load of 1% if redeemed within 1 year.",
-    "last_updated": "2026-12-31",
+    "last_updated": "2027-01-02",
     "scheme_id": "multi-cap",
     "source_id": "multi-cap",
     "source_name": "Groww",
@@ -464,7 +464,7 @@
   {
     "chunk_id": "multi-cap:min_sip",
     "fallback_answer": "The minimum SIP amount for HDFC Multi Cap Fund Direct Growth is ₹100.",
-    "last_updated": "2026-12-31",
+    "last_updated": "2027-01-02",
     "scheme_id": "multi-cap",
     "source_id": "multi-cap",
     "source_name": "Groww",
@@ -475,7 +475,7 @@
   {
     "chunk_id": "multi-cap:min_lumpsum",
     "fallback_answer": "The minimum lump sum investment amount for HDFC Multi Cap Fund Direct Growth is ₹100.",
-    "last_updated": "2026-12-31",
+    "last_updated": "2027-01-02",
     "scheme_id": "multi-cap",
     "source_id": "multi-cap",
     "source_name": "Groww",
@@ -486,7 +486,7 @@
   {
     "chunk_id": "multi-cap:lock_in",
     "fallback_answer": "Groww lists no lock-in period for HDFC Multi Cap Fund Direct Growth.",
-    "last_updated": "2026-12-31",
+    "last_updated": "2027-01-02",
     "scheme_id": "multi-cap",
     "source_id": "multi-cap",
     "source_name": "Groww",
@@ -497,7 +497,7 @@
   {
     "chunk_id": "multi-cap:riskometer",
     "fallback_answer": "The riskometer level of HDFC Multi Cap Fund Direct Growth is Very High.",
-    "last_updated": "2026-12-31",
+    "last_updated": "2027-01-02",
     "scheme_id": "multi-cap",
     "source_id": "multi-cap",
     "source_name": "Groww",
@@ -508,7 +508,7 @@
   {
     "chunk_id": "multi-cap:benchmark",
     "fallback_answer": "The benchmark of HDFC Multi Cap Fund Direct Growth is Nifty 500 Multicap 50:25:25 Total Return Index.",
-    "last_updated": "2026-12-31",
+    "last_updated": "2027-01-02",
     "scheme_id": "multi-cap",
     "source_id": "multi-cap",
     "source_name": "Groww",
@@ -519,7 +519,7 @@
   {
     "chunk_id": "multi-cap:fund_manager",
     "fallback_answer": "The fund managers of HDFC Multi Cap Fund Direct Growth are Amar Kalkundrikar, Bhagyesh Kagalkar and Gopal Agrawal.",
-    "last_updated": "2026-12-31",
+    "last_updated": "2027-01-02",
     "scheme_id": "multi-cap",
     "source_id": "multi-cap",
     "source_name": "Groww",
@@ -530,7 +530,7 @@
   {
     "chunk_id": "multi-cap:aum",
     "fallback_answer": "The fund size (AUM) of HDFC Multi Cap Fund is ₹21,151.56 crore.",
-    "last_updated": "2026-12-31",
+    "last_updated": "2027-01-02",
     "scheme_id": "multi-cap",
     "source_id": "multi-cap",
     "source_name": "Groww",
@@ -541,7 +541,7 @@
   {
     "chunk_id": "multi-cap:objective",
     "fallback_answer": "Investment objective of HDFC Multi Cap Fund: The scheme seeks to generate long term capital appreciation by investing in equity and equity related securities of large cap, mid cap and small cap companies.",
-    "last_updated": "2026-12-31",
+    "last_updated": "2027-01-02",
     "scheme_id": "multi-cap",
     "source_id": "multi-cap",
     "source_name": "Groww",
@@ -551,19 +551,19 @@
   },
   {
     "chunk_id": "pharma:expense_ratio",
-    "fallback_answer": "The expense ratio of HDFC Pharma and Healthcare Fund Direct Growth is 1.03%.",
-    "last_updated": "2026-12-31",
+    "fallback_answer": "The expense ratio of HDFC Pharma and Healthcare Fund Direct Growth is 1.02%.",
+    "last_updated": "2027-01-02",
     "scheme_id": "pharma",
     "source_id": "pharma",
     "source_name": "Groww",
     "source_url": "https://groww.in/mutual-funds/hdfc-pharma-and-healthcare-fund-direct-growth",
-    "text": "The expense ratio of HDFC Pharma and Healthcare Fund Direct Growth is 1.03%. (expense ratio, total expense ratio, TER, annual fee, yearly management charges, cost)",
+    "text": "The expense ratio of HDFC Pharma and Healthcare Fund Direct Growth is 1.02%. (expense ratio, total expense ratio, TER, annual fee, yearly management charges, cost)",
     "topic": "expense_ratio"
   },
   {
     "chunk_id": "pharma:exit_load",
     "fallback_answer": "For HDFC Pharma and Healthcare Fund Direct Growth: Exit load of 1%, if redeemed within 30 days.",
-    "last_updated": "2026-12-31",
+    "last_updated": "2027-01-02",
     "scheme_id": "pharma",
     "source_id": "pharma",
     "source_name": "Groww",
@@ -574,7 +574,7 @@
   {
     "chunk_id": "pharma:min_sip",
     "fallback_answer": "The minimum SIP amount for HDFC Pharma and Healthcare Fund Direct Growth is ₹100.",
-    "last_updated": "2026-12-31",
+    "last_updated": "2027-01-02",
     "scheme_id": "pharma",
     "source_id": "pharma",
     "source_name": "Groww",
@@ -585,7 +585,7 @@
   {
     "chunk_id": "pharma:min_lumpsum",
     "fallback_answer": "The minimum lump sum investment amount for HDFC Pharma and Healthcare Fund Direct Growth is ₹100.",
-    "last_updated": "2026-12-31",
+    "last_updated": "2027-01-02",
     "scheme_id": "pharma",
     "source_id": "pharma",
     "source_name": "Groww",
@@ -596,7 +596,7 @@
   {
     "chunk_id": "pharma:lock_in",
     "fallback_answer": "Groww lists no lock-in period for HDFC Pharma and Healthcare Fund Direct Growth.",
-    "last_updated": "2026-12-31",
+    "last_updated": "2027-01-02",
     "scheme_id": "pharma",
     "source_id": "pharma",
     "source_name": "Groww",
@@ -607,7 +607,7 @@
   {
     "chunk_id": "pharma:riskometer",
     "fallback_answer": "The riskometer level of HDFC Pharma and Healthcare Fund Direct Growth is Very High.",
-    "last_updated": "2026-12-31",
+    "last_updated": "2027-01-02",
     "scheme_id": "pharma",
     "source_id": "pharma",
     "source_name": "Groww",
@@ -618,7 +618,7 @@
   {
     "chunk_id": "pharma:benchmark",
     "fallback_answer": "The benchmark of HDFC Pharma and Healthcare Fund Direct Growth is BSE Healthcare Total Return Index.",
-    "last_updated": "2026-12-31",
+    "last_updated": "2027-01-02",
     "scheme_id": "pharma",
     "source_id": "pharma",
     "source_name": "Groww",
@@ -629,7 +629,7 @@
   {
     "chunk_id": "pharma:fund_manager",
     "fallback_answer": "The fund managers of HDFC Pharma and Healthcare Fund Direct Growth are Bhagyesh Kagalkar, Gopal Agrawal and Nikhil Mathur.",
-    "last_updated": "2026-12-31",
+    "last_updated": "2027-01-02",
     "scheme_id": "pharma",
     "source_id": "pharma",
     "source_name": "Groww",
@@ -640,7 +640,7 @@
   {
     "chunk_id": "pharma:aum",
     "fallback_answer": "The fund size (AUM) of HDFC Pharma and Healthcare Fund is ₹4,311.15 crore.",
-    "last_updated": "2026-12-31",
+    "last_updated": "2027-01-02",
     "scheme_id": "pharma",
     "source_id": "pharma",
     "source_name": "Groww",
@@ -651,7 +651,7 @@
   {
     "chunk_id": "pharma:objective",
     "fallback_answer": "Investment objective of HDFC Pharma and Healthcare Fund: The scheme seeks to provide long-term capital appreciation by investing predominantly in equity and equity related securities of Pharma and healthcare companies.",
-    "last_updated": "2026-12-31",
+    "last_updated": "2027-01-02",
     "scheme_id": "pharma",
     "source_id": "pharma",
     "source_name": "Groww",
@@ -662,7 +662,7 @@
   {
     "chunk_id": "flexi-cap:expense_ratio",
     "fallback_answer": "The expense ratio of HDFC Flexi Cap Fund Direct Growth is 0.74%.",
-    "last_updated": "2026-12-31",
+    "last_updated": "2027-01-02",
     "scheme_id": "flexi-cap",
     "source_id": "flexi-cap",
     "source_name": "Groww",
@@ -673,7 +673,7 @@
   {
     "chunk_id": "flexi-cap:exit_load",
     "fallback_answer": "For HDFC Flexi Cap Fund Direct Growth: Exit load of 1% if redeemed within 1 year.",
-    "last_updated": "2026-12-31",
+    "last_updated": "2027-01-02",
     "scheme_id": "flexi-cap",
     "source_id": "flexi-cap",
     "source_name": "Groww",
@@ -684,7 +684,7 @@
   {
     "chunk_id": "flexi-cap:min_sip",
     "fallback_answer": "The minimum SIP amount for HDFC Flexi Cap Fund Direct Growth is ₹100.",
-    "last_updated": "2026-12-31",
+    "last_updated": "2027-01-02",
     "scheme_id": "flexi-cap",
     "source_id": "flexi-cap",
     "source_name": "Groww",
@@ -695,7 +695,7 @@
   {
     "chunk_id": "flexi-cap:min_lumpsum",
     "fallback_answer": "The minimum lump sum investment amount for HDFC Flexi Cap Fund Direct Growth is ₹100.",
-    "last_updated": "2026-12-31",
+    "last_updated": "2027-01-02",
     "scheme_id": "flexi-cap",
     "source_id": "flexi-cap",
     "source_name": "Groww",
@@ -706,7 +706,7 @@
   {
     "chunk_id": "flexi-cap:lock_in",
     "fallback_answer": "Groww lists no lock-in period for HDFC Flexi Cap Fund Direct Growth.",
-    "last_updated": "2026-12-31",
+    "last_updated": "2027-01-02",
     "scheme_id": "flexi-cap",
     "source_id": "flexi-cap",
     "source_name": "Groww",
@@ -717,7 +717,7 @@
   {
     "chunk_id": "flexi-cap:riskometer",
     "fallback_answer": "The riskometer level of HDFC Flexi Cap Fund Direct Growth is Very High.",
-    "last_updated": "2026-12-31",
+    "last_updated": "2027-01-02",
     "scheme_id": "flexi-cap",
     "source_id": "flexi-cap",
     "source_name": "Groww",
@@ -728,7 +728,7 @@
   {
     "chunk_id": "flexi-cap:benchmark",
     "fallback_answer": "The benchmark of HDFC Flexi Cap Fund Direct Growth is NIFTY 500 Total Return Index.",
-    "last_updated": "2026-12-31",
+    "last_updated": "2027-01-02",
     "scheme_id": "flexi-cap",
     "source_id": "flexi-cap",
     "source_name": "Groww",
@@ -739,7 +739,7 @@
   {
     "chunk_id": "flexi-cap:fund_manager",
     "fallback_answer": "The fund managers of HDFC Flexi Cap Fund Direct Growth are Amit Ganatra, Bhagyesh Kagalkar and Gopal Agrawal.",
-    "last_updated": "2026-12-31",
+    "last_updated": "2027-01-02",
     "scheme_id": "flexi-cap",
     "source_id": "flexi-cap",
     "source_name": "Groww",
@@ -750,7 +750,7 @@
   {
     "chunk_id": "flexi-cap:aum",
     "fallback_answer": "The fund size (AUM) of HDFC Flexi Cap Fund is ₹124,983.04 crore.",
-    "last_updated": "2026-12-31",
+    "last_updated": "2027-01-02",
     "scheme_id": "flexi-cap",
     "source_id": "flexi-cap",
     "source_name": "Groww",
@@ -761,7 +761,7 @@
   {
     "chunk_id": "flexi-cap:objective",
     "fallback_answer": "Investment objective of HDFC Flexi Cap Fund: The scheme seeks to generate capital appreciation / income from a portfolio, predominantly invested in equity & equity related instruments.",
-    "last_updated": "2026-12-31",
+    "last_updated": "2027-01-02",
     "scheme_id": "flexi-cap",
     "source_id": "flexi-cap",
     "source_name": "Groww",
@@ -771,19 +771,19 @@
   },
   {
     "chunk_id": "defence:expense_ratio",
-    "fallback_answer": "The expense ratio of HDFC Defence Fund Direct Growth is 0.87%.",
-    "last_updated": "2026-12-31",
+    "fallback_answer": "The expense ratio of HDFC Defence Fund Direct Growth is 0.88%.",
+    "last_updated": "2027-01-02",
     "scheme_id": "defence",
     "source_id": "defence",
     "source_name": "Groww",
     "source_url": "https://groww.in/mutual-funds/hdfc-defence-fund-direct-growth",
-    "text": "The expense ratio of HDFC Defence Fund Direct Growth is 0.87%. (expense ratio, total expense ratio, TER, annual fee, yearly management charges, cost)",
+    "text": "The expense ratio of HDFC Defence Fund Direct Growth is 0.88%. (expense ratio, total expense ratio, TER, annual fee, yearly management charges, cost)",
     "topic": "expense_ratio"
   },
   {
     "chunk_id": "defence:exit_load",
     "fallback_answer": "For HDFC Defence Fund Direct Growth: Exit load of 1%, if redeemed within 1 year.",
-    "last_updated": "2026-12-31",
+    "last_updated": "2027-01-02",
     "scheme_id": "defence",
     "source_id": "defence",
     "source_name": "Groww",
@@ -794,7 +794,7 @@
   {
     "chunk_id": "defence:min_sip",
     "fallback_answer": "The minimum SIP amount for HDFC Defence Fund Direct Growth is ₹100.",
-    "last_updated": "2026-12-31",
+    "last_updated": "2027-01-02",
     "scheme_id": "defence",
     "source_id": "defence",
     "source_name": "Groww",
@@ -805,7 +805,7 @@
   {
     "chunk_id": "defence:min_lumpsum",
     "fallback_answer": "Groww currently shows that lump sum investments in HDFC Defence Fund Direct Growth are not allowed.",
-    "last_updated": "2026-12-31",
+    "last_updated": "2027-01-02",
     "scheme_id": "defence",
     "source_id": "defence",
     "source_name": "Groww",
@@ -816,7 +816,7 @@
   {
     "chunk_id": "defence:lock_in",
     "fallback_answer": "Groww lists no lock-in period for HDFC Defence Fund Direct Growth.",
-    "last_updated": "2026-12-31",
+    "last_updated": "2027-01-02",
     "scheme_id": "defence",
     "source_id": "defence",
     "source_name": "Groww",
@@ -827,7 +827,7 @@
   {
     "chunk_id": "defence:riskometer",
     "fallback_answer": "The riskometer level of HDFC Defence Fund Direct Growth is Very High.",
-    "last_updated": "2026-12-31",
+    "last_updated": "2027-01-02",
     "scheme_id": "defence",
     "source_id": "defence",
     "source_name": "Groww",
@@ -838,7 +838,7 @@
   {
     "chunk_id": "defence:benchmark",
     "fallback_answer": "The benchmark of HDFC Defence Fund Direct Growth is Nifty India Defence Total Return Index.",
-    "last_updated": "2026-12-31",
+    "last_updated": "2027-01-02",
     "scheme_id": "defence",
     "source_id": "defence",
     "source_name": "Groww",
@@ -849,7 +849,7 @@
   {
     "chunk_id": "defence:fund_manager",
     "fallback_answer": "The fund managers of HDFC Defence Fund Direct Growth are Bhagyesh Kagalkar, Gopal Agrawal, Priya Ranjan and Rahul Baijal.",
-    "last_updated": "2026-12-31",
+    "last_updated": "2027-01-02",
     "scheme_id": "defence",
     "source_id": "defence",
     "source_name": "Groww",
@@ -860,7 +860,7 @@
   {
     "chunk_id": "defence:aum",
     "fallback_answer": "The fund size (AUM) of HDFC Defence Fund is ₹12,530.79 crore.",
-    "last_updated": "2026-12-31",
+    "last_updated": "2027-01-02",
     "scheme_id": "defence",
     "source_id": "defence",
     "source_name": "Groww",
@@ -871,7 +871,7 @@
   {
     "chunk_id": "defence:objective",
     "fallback_answer": "Investment objective of HDFC Defence Fund: The scheme seeks to provide long-term capital appreciation by investing predominantly in equity and equity related securities of Defence & allied sector companies.",
-    "last_updated": "2026-12-31",
+    "last_updated": "2027-01-02",
     "scheme_id": "defence",
     "source_id": "defence",
     "source_name": "Groww",
@@ -882,7 +882,7 @@
   {
     "chunk_id": "innovation:expense_ratio",
     "fallback_answer": "The expense ratio of HDFC Innovation Fund Direct Growth is 0.99%.",
-    "last_updated": "2026-12-31",
+    "last_updated": "2027-01-02",
     "scheme_id": "innovation",
     "source_id": "innovation",
     "source_name": "Groww",
@@ -893,7 +893,7 @@
   {
     "chunk_id": "innovation:exit_load",
     "fallback_answer": "For HDFC Innovation Fund Direct Growth: Exit load of 1%, if redeemed within 1 month.",
-    "last_updated": "2026-12-31",
+    "last_updated": "2027-01-02",
     "scheme_id": "innovation",
     "source_id": "innovation",
     "source_name": "Groww",
@@ -904,7 +904,7 @@
   {
     "chunk_id": "innovation:min_sip",
     "fallback_answer": "The minimum SIP amount for HDFC Innovation Fund Direct Growth is ₹100.",
-    "last_updated": "2026-12-31",
+    "last_updated": "2027-01-02",
     "scheme_id": "innovation",
     "source_id": "innovation",
     "source_name": "Groww",
@@ -915,7 +915,7 @@
   {
     "chunk_id": "innovation:min_lumpsum",
     "fallback_answer": "The minimum lump sum investment amount for HDFC Innovation Fund Direct Growth is ₹100.",
-    "last_updated": "2026-12-31",
+    "last_updated": "2027-01-02",
     "scheme_id": "innovation",
     "source_id": "innovation",
     "source_name": "Groww",
@@ -926,7 +926,7 @@
   {
     "chunk_id": "innovation:lock_in",
     "fallback_answer": "Groww lists no lock-in period for HDFC Innovation Fund Direct Growth.",
-    "last_updated": "2026-12-31",
+    "last_updated": "2027-01-02",
     "scheme_id": "innovation",
     "source_id": "innovation",
     "source_name": "Groww",
@@ -937,7 +937,7 @@
   {
     "chunk_id": "innovation:riskometer",
     "fallback_answer": "The riskometer level of HDFC Innovation Fund Direct Growth is Very High.",
-    "last_updated": "2026-12-31",
+    "last_updated": "2027-01-02",
     "scheme_id": "innovation",
     "source_id": "innovation",
     "source_name": "Groww",
@@ -948,7 +948,7 @@
   {
     "chunk_id": "innovation:benchmark",
     "fallback_answer": "The benchmark of HDFC Innovation Fund Direct Growth is NIFTY 500 Total Return Index.",
-    "last_updated": "2026-12-31",
+    "last_updated": "2027-01-02",
     "scheme_id": "innovation",
     "source_id": "innovation",
     "source_name": "Groww",
@@ -959,7 +959,7 @@
   {
     "chunk_id": "innovation:fund_manager",
     "fallback_answer": "The fund managers of HDFC Innovation Fund Direct Growth are Amit Sinha, Bhagyesh Kagalkar and Gopal Agrawal.",
-    "last_updated": "2026-12-31",
+    "last_updated": "2027-01-02",
     "scheme_id": "innovation",
     "source_id": "innovation",
     "source_name": "Groww",
@@ -970,7 +970,7 @@
   {
     "chunk_id": "innovation:aum",
     "fallback_answer": "The fund size (AUM) of HDFC Innovation Fund is ₹3,495.02 crore.",
-    "last_updated": "2026-12-31",
+    "last_updated": "2027-01-02",
     "scheme_id": "innovation",
     "source_id": "innovation",
     "source_name": "Groww",
@@ -981,7 +981,7 @@
   {
     "chunk_id": "innovation:objective",
     "fallback_answer": "Investment objective of HDFC Innovation Fund: The scheme seeks to generate long-term capital appreciation / income by investing in companies that are adopting innovative themes and strategies. There is no assurance that the investment objective of the scheme will be achieved.",
-    "last_updated": "2026-12-31",
+    "last_updated": "2027-01-02",
     "scheme_id": "innovation",
     "source_id": "innovation",
     "source_name": "Groww",
@@ -992,7 +992,7 @@
   {
     "chunk_id": "nifty-50:expense_ratio",
     "fallback_answer": "The expense ratio of HDFC NIFTY 50 Index Fund Direct Growth is 0.29%.",
-    "last_updated": "2026-12-31",
+    "last_updated": "2027-01-02",
     "scheme_id": "nifty-50",
     "source_id": "nifty-50",
     "source_name": "Groww",
@@ -1003,7 +1003,7 @@
   {
     "chunk_id": "nifty-50:exit_load",
     "fallback_answer": "For HDFC NIFTY 50 Index Fund Direct Growth: Exit load of 0.25% if redeemed within 3 days.",
-    "last_updated": "2026-12-31",
+    "last_updated": "2027-01-02",
     "scheme_id": "nifty-50",
     "source_id": "nifty-50",
     "source_name": "Groww",
@@ -1014,7 +1014,7 @@
   {
     "chunk_id": "nifty-50:min_sip",
     "fallback_answer": "The minimum SIP amount for HDFC NIFTY 50 Index Fund Direct Growth is ₹100.",
-    "last_updated": "2026-12-31",
+    "last_updated": "2027-01-02",
     "scheme_id": "nifty-50",
     "source_id": "nifty-50",
     "source_name": "Groww",
@@ -1025,7 +1025,7 @@
   {
     "chunk_id": "nifty-50:min_lumpsum",
     "fallback_answer": "The minimum lump sum investment amount for HDFC NIFTY 50 Index Fund Direct Growth is ₹100.",
-    "last_updated": "2026-12-31",
+    "last_updated": "2027-01-02",
     "scheme_id": "nifty-50",
     "source_id": "nifty-50",
     "source_name": "Groww",
@@ -1036,7 +1036,7 @@
   {
     "chunk_id": "nifty-50:lock_in",
     "fallback_answer": "Groww lists no lock-in period for HDFC NIFTY 50 Index Fund Direct Growth.",
-    "last_updated": "2026-12-31",
+    "last_updated": "2027-01-02",
     "scheme_id": "nifty-50",
     "source_id": "nifty-50",
     "source_name": "Groww",
@@ -1047,7 +1047,7 @@
   {
     "chunk_id": "nifty-50:riskometer",
     "fallback_answer": "The riskometer level of HDFC NIFTY 50 Index Fund Direct Growth is Very High.",
-    "last_updated": "2026-12-31",
+    "last_updated": "2027-01-02",
     "scheme_id": "nifty-50",
     "source_id": "nifty-50",
     "source_name": "Groww",
@@ -1058,7 +1058,7 @@
   {
     "chunk_id": "nifty-50:benchmark",
     "fallback_answer": "The benchmark of HDFC NIFTY 50 Index Fund Direct Growth is NIFTY 50 Total Return Index.",
-    "last_updated": "2026-12-31",
+    "last_updated": "2027-01-02",
     "scheme_id": "nifty-50",
     "source_id": "nifty-50",
     "source_name": "Groww",
@@ -1069,7 +1069,7 @@
   {
     "chunk_id": "nifty-50:fund_manager",
     "fallback_answer": "The fund managers of HDFC NIFTY 50 Index Fund Direct Growth are Arun Agarwal and Nandita Menezes.",
-    "last_updated": "2026-12-31",
+    "last_updated": "2027-01-02",
     "scheme_id": "nifty-50",
     "source_id": "nifty-50",
     "source_name": "Groww",
@@ -1080,7 +1080,7 @@
   {
     "chunk_id": "nifty-50:aum",
     "fallback_answer": "The fund size (AUM) of HDFC NIFTY 50 Index Fund is ₹25,666.97 crore.",
-    "last_updated": "2026-12-31",
+    "last_updated": "2027-01-02",
     "scheme_id": "nifty-50",
     "source_id": "nifty-50",
     "source_name": "Groww",
@@ -1091,7 +1091,7 @@
   {
     "chunk_id": "nifty-50:objective",
     "fallback_answer": "Investment objective of HDFC NIFTY 50 Index Fund: The Scheme seeks to generate returns that are commensurate with the performance of the NIFTY 50 Index, subject to tracking errors.",
-    "last_updated": "2026-12-31",
+    "last_updated": "2027-01-02",
     "scheme_id": "nifty-50",
     "source_id": "nifty-50",
     "source_name": "Groww",
@@ -1102,7 +1102,7 @@
   {
     "chunk_id": "gold-fof:expense_ratio",
     "fallback_answer": "The expense ratio of HDFC Gold ETF Fund of Fund Direct Growth is 0.2%.",
-    "last_updated": "2026-12-31",
+    "last_updated": "2027-01-02",
     "scheme_id": "gold-fof",
     "source_id": "gold-fof",
     "source_name": "Groww",
@@ -1113,7 +1113,7 @@
   {
     "chunk_id": "gold-fof:exit_load",
     "fallback_answer": "For HDFC Gold ETF Fund of Fund Direct Growth: Exit load of 1%, if redeemed within 15 days.",
-    "last_updated": "2026-12-31",
+    "last_updated": "2027-01-02",
     "scheme_id": "gold-fof",
     "source_id": "gold-fof",
     "source_name": "Groww",
@@ -1124,7 +1124,7 @@
   {
     "chunk_id": "gold-fof:min_sip",
     "fallback_answer": "Groww currently shows that SIP investments in HDFC Gold ETF Fund of Fund Direct Growth are not allowed.",
-    "last_updated": "2026-12-31",
+    "last_updated": "2027-01-02",
     "scheme_id": "gold-fof",
     "source_id": "gold-fof",
     "source_name": "Groww",
@@ -1135,7 +1135,7 @@
   {
     "chunk_id": "gold-fof:min_lumpsum",
     "fallback_answer": "Groww currently shows that lump sum investments in HDFC Gold ETF Fund of Fund Direct Growth are not allowed.",
-    "last_updated": "2026-12-31",
+    "last_updated": "2027-01-02",
     "scheme_id": "gold-fof",
     "source_id": "gold-fof",
     "source_name": "Groww",
@@ -1146,7 +1146,7 @@
   {
     "chunk_id": "gold-fof:lock_in",
     "fallback_answer": "Groww lists no lock-in period for HDFC Gold ETF Fund of Fund Direct Growth.",
-    "last_updated": "2026-12-31",
+    "last_updated": "2027-01-02",
     "scheme_id": "gold-fof",
     "source_id": "gold-fof",
     "source_name": "Groww",
@@ -1157,7 +1157,7 @@
   {
     "chunk_id": "gold-fof:riskometer",
     "fallback_answer": "The riskometer level of HDFC Gold ETF Fund of Fund Direct Growth is High.",
-    "last_updated": "2026-12-31",
+    "last_updated": "2027-01-02",
     "scheme_id": "gold-fof",
     "source_id": "gold-fof",
     "source_name": "Groww",
@@ -1168,7 +1168,7 @@
   {
     "chunk_id": "gold-fof:benchmark",
     "fallback_answer": "The benchmark of HDFC Gold ETF Fund of Fund Direct Growth is Domestic Price of Gold.",
-    "last_updated": "2026-12-31",
+    "last_updated": "2027-01-02",
     "scheme_id": "gold-fof",
     "source_id": "gold-fof",
     "source_name": "Groww",
@@ -1179,7 +1179,7 @@
   {
     "chunk_id": "gold-fof:fund_manager",
     "fallback_answer": "The fund managers of HDFC Gold ETF Fund of Fund Direct Growth are Arun Agarwal and Nandita Menezes.",
-    "last_updated": "2026-12-31",
+    "last_updated": "2027-01-02",
     "scheme_id": "gold-fof",
     "source_id": "gold-fof",
     "source_name": "Groww",
@@ -1190,7 +1190,7 @@
   {
     "chunk_id": "gold-fof:aum",
     "fallback_answer": "The fund size (AUM) of HDFC Gold ETF Fund of Fund is ₹10,098.54 crore.",
-    "last_updated": "2026-12-31",
+    "last_updated": "2027-01-02",
     "scheme_id": "gold-fof",
     "source_id": "gold-fof",
     "source_name": "Groww",
@@ -1201,7 +1201,7 @@
   {
     "chunk_id": "gold-fof:objective",
     "fallback_answer": "Investment objective of HDFC Gold ETF Fund of Fund: The Scheme seeks to generate capital appreciation by investing in units of HDFC Gold Exchange Traded Fund.",
-    "last_updated": "2026-12-31",
+    "last_updated": "2027-01-02",
     "scheme_id": "gold-fof",
     "source_id": "gold-fof",
     "source_name": "Groww",
@@ -1212,7 +1212,7 @@
   {
     "chunk_id": "sensex:expense_ratio",
     "fallback_answer": "The expense ratio of HDFC BSE Sensex Index Fund Direct Growth is 0.23%.",
-    "last_updated": "2026-12-31",
+    "last_updated": "2027-01-02",
     "scheme_id": "sensex",
     "source_id": "sensex",
     "source_name": "Groww",
@@ -1223,7 +1223,7 @@
   {
     "chunk_id": "sensex:exit_load",
     "fallback_answer": "For HDFC BSE Sensex Index Fund Direct Growth: Exit load of 0.25% if redeemed within 3 days.",
-    "last_updated": "2026-12-31",
+    "last_updated": "2027-01-02",
     "scheme_id": "sensex",
     "source_id": "sensex",
     "source_name": "Groww",
@@ -1234,7 +1234,7 @@
   {
     "chunk_id": "sensex:min_sip",
     "fallback_answer": "The minimum SIP amount for HDFC BSE Sensex Index Fund Direct Growth is ₹100.",
-    "last_updated": "2026-12-31",
+    "last_updated": "2027-01-02",
     "scheme_id": "sensex",
     "source_id": "sensex",
     "source_name": "Groww",
@@ -1245,7 +1245,7 @@
   {
     "chunk_id": "sensex:min_lumpsum",
     "fallback_answer": "The minimum lump sum investment amount for HDFC BSE Sensex Index Fund Direct Growth is ₹100.",
-    "last_updated": "2026-12-31",
+    "last_updated": "2027-01-02",
     "scheme_id": "sensex",
     "source_id": "sensex",
     "source_name": "Groww",
@@ -1256,7 +1256,7 @@
   {
     "chunk_id": "sensex:lock_in",
     "fallback_answer": "Groww lists no lock-in period for HDFC BSE Sensex Index Fund Direct Growth.",
-    "last_updated": "2026-12-31",
+    "last_updated": "2027-01-02",
     "scheme_id": "sensex",
     "source_id": "sensex",
     "source_name": "Groww",
@@ -1267,7 +1267,7 @@
   {
     "chunk_id": "sensex:riskometer",
     "fallback_answer": "The riskometer level of HDFC BSE Sensex Index Fund Direct Growth is Very High.",
-    "last_updated": "2026-12-31",
+    "last_updated": "2027-01-02",
     "scheme_id": "sensex",
     "source_id": "sensex",
     "source_name": "Groww",
@@ -1278,7 +1278,7 @@
   {
     "chunk_id": "sensex:benchmark",
     "fallback_answer": "The benchmark of HDFC BSE Sensex Index Fund Direct Growth is BSE Sensex Total Return Index.",
-    "last_updated": "2026-12-31",
+    "last_updated": "2027-01-02",
     "scheme_id": "sensex",
     "source_id": "sensex",
     "source_name": "Groww",
@@ -1289,7 +1289,7 @@
   {
     "chunk_id": "sensex:fund_manager",
     "fallback_answer": "The fund managers of HDFC BSE Sensex Index Fund Direct Growth are Arun Agarwal and Nandita Menezes.",
-    "last_updated": "2026-12-31",
+    "last_updated": "2027-01-02",
     "scheme_id": "sensex",
     "source_id": "sensex",
     "source_name": "Groww",
@@ -1300,7 +1300,7 @@
   {
     "chunk_id": "sensex:aum",
     "fallback_answer": "The fund size (AUM) of HDFC BSE Sensex Index Fund is ₹9,352.43 crore.",
-    "last_updated": "2026-12-31",
+    "last_updated": "2027-01-02",
     "scheme_id": "sensex",
     "source_id": "sensex",
     "source_name": "Groww",
@@ -1311,7 +1311,7 @@
   {
     "chunk_id": "sensex:objective",
     "fallback_answer": "Investment objective of HDFC BSE Sensex Index Fund: The scheme aims to generate returns that are commensurate with the performance of S&P BSE Sensex, subject to tracking errors.",
-    "last_updated": "2026-12-31",
+    "last_updated": "2027-01-02",
     "scheme_id": "sensex",
     "source_id": "sensex",
     "source_name": "Groww",
@@ -1322,7 +1322,7 @@
   {
     "chunk_id": "elss:expense_ratio",
     "fallback_answer": "The expense ratio of HDFC ELSS Tax Saver Fund Direct Growth is 1.18%.",
-    "last_updated": "2026-12-31",
+    "last_updated": "2027-01-02",
     "scheme_id": "elss",
     "source_id": "elss",
     "source_name": "Groww",
@@ -1333,7 +1333,7 @@
   {
     "chunk_id": "elss:exit_load",
     "fallback_answer": "HDFC ELSS Tax Saver Fund Direct Growth has no exit load.",
-    "last_updated": "2026-12-31",
+    "last_updated": "2027-01-02",
     "scheme_id": "elss",
     "source_id": "elss",
     "source_name": "Groww",
@@ -1344,7 +1344,7 @@
   {
     "chunk_id": "elss:min_sip",
     "fallback_answer": "The minimum SIP amount for HDFC ELSS Tax Saver Fund Direct Growth is ₹500.",
-    "last_updated": "2026-12-31",
+    "last_updated": "2027-01-02",
     "scheme_id": "elss",
     "source_id": "elss",
     "source_name": "Groww",
@@ -1355,7 +1355,7 @@
   {
     "chunk_id": "elss:min_lumpsum",
     "fallback_answer": "The minimum lump sum investment amount for HDFC ELSS Tax Saver Fund Direct Growth is ₹500.",
-    "last_updated": "2026-12-31",
+    "last_updated": "2027-01-02",
     "scheme_id": "elss",
     "source_id": "elss",
     "source_name": "Groww",
@@ -1366,7 +1366,7 @@
   {
     "chunk_id": "elss:lock_in",
     "fallback_answer": "HDFC ELSS Tax Saver Fund Direct Growth has a lock-in period of 3 years.",
-    "last_updated": "2026-12-31",
+    "last_updated": "2027-01-02",
     "scheme_id": "elss",
     "source_id": "elss",
     "source_name": "Groww",
@@ -1377,7 +1377,7 @@
   {
     "chunk_id": "elss:riskometer",
     "fallback_answer": "The riskometer level of HDFC ELSS Tax Saver Fund Direct Growth is Very High.",
-    "last_updated": "2026-12-31",
+    "last_updated": "2027-01-02",
     "scheme_id": "elss",
     "source_id": "elss",
     "source_name": "Groww",
@@ -1388,7 +1388,7 @@
   {
     "chunk_id": "elss:benchmark",
     "fallback_answer": "The benchmark of HDFC ELSS Tax Saver Fund Direct Growth is NIFTY 500 Total Return Index.",
-    "last_updated": "2026-12-31",
+    "last_updated": "2027-01-02",
     "scheme_id": "elss",
     "source_id": "elss",
     "source_name": "Groww",
@@ -1399,7 +1399,7 @@
   {
     "chunk_id": "elss:fund_manager",
     "fallback_answer": "The fund managers of HDFC ELSS Tax Saver Fund Direct Growth are Amar Kalkundrikar and Gopal Agrawal.",
-    "last_updated": "2026-12-31",
+    "last_updated": "2027-01-02",
     "scheme_id": "elss",
     "source_id": "elss",
     "source_name": "Groww",
@@ -1410,7 +1410,7 @@
   {
     "chunk_id": "elss:aum",
     "fallback_answer": "The fund size (AUM) of HDFC ELSS Tax Saver Fund is ₹16,845.53 crore.",
-    "last_updated": "2026-12-31",
+    "last_updated": "2027-01-02",
     "scheme_id": "elss",
     "source_id": "elss",
     "source_name": "Groww",
@@ -1421,7 +1421,7 @@
   {
     "chunk_id": "elss:objective",
     "fallback_answer": "Investment objective of HDFC ELSS Tax Saver Fund: The scheme seeks to generate capital appreciation / income from a portfolio, comprising predominantly of equity & equity related instruments.",
-    "last_updated": "2026-12-31",
+    "last_updated": "2027-01-02",
     "scheme_id": "elss",
     "source_id": "elss",
     "source_name": "Groww",
